@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Direito Internacional Público - 50 Questões V/F</title>
+<style>
+  :root {
+    --bg:#0f172a;
+    --card:#111827;
+    --text:#e5e7eb;
+    --muted:#94a3b8;
+    --accent:#38bdf8;
+    --ok:#16a34a;
+    --err:#dc2626;
+    --border:#1f2937;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin:0; padding:24px;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, 'Helvetica Neue', Arial, 'Apple Color Emoji','Segoe UI Emoji';
+    background: linear-gradient(180deg,#0b1021, #0f172a 30%);
+    color: var(--text);
+  }
+  header {
+    max-width: 980px; margin: 0 auto 24px auto;
+  }
+  h1 {
+    font-size: clamp(1.4rem, 2.4vw + 1rem, 2.2rem);
+    margin:0 0 8px 0;
+  }
+  p.lead { color: var(--muted); margin:0 0 16px 0; }
+  .container {
+    max-width: 980px; margin: 0 auto;
+    display: grid; gap: 16px;
+  }
+  .question {
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+  }
+  .qtitle {
+    display:flex; gap:10px; align-items:flex-start;
+    font-weight: 600; margin-bottom: 10px;
+  }
+  .badge {
+    min-width: 34px; height: 28px; padding: 4px 10px;
+    background: #0ea5e9; color: #001018; border-radius: 999px;
+    font-weight: 700; display:inline-flex; align-items:center; justify-content:center;
+  }
+  .stem { flex: 1; }
+  .options { display:flex; gap:10px; flex-wrap: wrap; }
+  button.option {
+    background: #0b1225; color: var(--text);
+    border: 1px solid var(--border);
+    padding: 10px 14px; border-radius: 10px;
+    cursor: pointer; font-weight: 600;
+    transition: transform .05s ease;
+  }
+  button.option:hover { transform: translateY(-1px); }
+  button.option.correct { background: #062412; border-color: #0c3a1b; color: #c7f9cc; }
+  button.option.incorrect { background: #2a0e0e; border-color: #581212; color: #ffd1d1; }
+  .feedback { margin-top: 8px; font-weight: 700; }
+  .feedback.ok { color: var(--ok); }
+  .feedback.err { color: var(--err); }
+  .explanation {
+    margin-top: 10px; padding: 12px;
+    background: #0a142e; border-left: 4px solid var(--accent);
+    display:none; border-radius: 10px;
+    color: #dbeafe;
+  }
+  .src { color: #9dd1ff; font-size: .95rem; margin-top: 8px; }
+  footer { max-width:980px; margin: 24px auto 0 auto; color: var(--muted); font-size: .95rem; }
+  .tip { color:#86efac; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg:#f7fafc; --card:#ffffff; --text:#0f172a; --muted:#334155; --accent:#0284c7; --ok:#15803d; --err:#b91c1c; --border:#e5e7eb; }
+    body { background: #f4f6fb; }
+    .question { background: #ffffff; }
+    button.option { background: #f8fafc; color: #0f172a; }
+    .explanation { background: #eef6ff; color: #0b2947; }
+    .src { color: #0b5394; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Direito Internacional Público — 50 Questões V/F</h1>
+  <p class="lead">Layout offline, responsivo, com correção imediata, explicações e fonte do material. Dica <span class="tip">anti-pegadinha</span>: atenção a termos como <em>assinatura ≠ ratificação</em>, <em>vigência interna ≠ internacional</em>, <em>bons ofícios ≠ mediação</em>, e <em>quantitativo ≠ qualitativo</em>.</p>
+</header>
+<div class="container" id="quiz">
+
+</div>
+<footer>
+  Baseado no arquivo anexado: <strong>Unidade II - Direito Internacional Público</strong>. As explicações citam trechos do material para revisão rápida. 【9†source】
+</footer>
+<script>
+(function(){
+  const data = [{"t": "Os tratados internacionais não precisam estar registrados na ONU para terem validade jurídica.", "c": "V", "e": "Registro na ONU não é requisito de validade. O registro é relevante para que a ONU possa dirimir conflitos derivados do tratado. Pegadinha: confundir validade com o mecanismo de solução de controvérsias.", "s": "Trecho do material: \"Os Tratados, para que tenham validade, não necessitam estar registrados na ONU. Esse registro só será necessário para que a ONU dirima conflitos deles advindos.\" 【9†source】"}, {"t": "A assinatura de um tratado, por si só, vincula definitivamente o Estado ao cumprimento de suas cláusulas.", "c": "F", "e": "A assinatura não gera vinculação definitiva. A vinculação ocorre com a ratificação (manifestação formal do Estado). Pegadinha clássica: confundir assinatura com ratificação.", "s": "Trecho do material: \"Assinatura não vincula ao tratado. A vinculação ocorre com a ratificação da assinatura (fase 3).\" 【9†source】"}, {"t": "No Brasil, a competência para celebrar tratados é do Presidente da República, sujeita a referendo do Congresso Nacional.", "c": "V", "e": "A CF/88 atribui ao Presidente celebrar tratados (art. 84, VIII), sujeitos ao referendo do Congresso (Decreto Legislativo – art. 49, I).", "s": "Trecho do material: \"No Brasil, é o Presidente da República (art. 84, VIII, CF/88)... Aquiescendo, o Congresso Nacional expedirá um Decreto Legislativo (art. 49, I, CF/88).\" 【9†source】"}, {"t": "O Presidente da República pode delegar ao Ministro das Relações Exteriores a decisão sobre a conveniência de celebrar um tratado.", "c": "F", "e": "O art. 84, parágrafo único, permite a delegação de algumas funções, mas não da conveniência/decisão de celebrar tratado; por isso o ministro atua como preposto do Presidente.", "s": "Trecho do material: \"...permite a delegação de algumas funções presidenciais, mas não prevê a delegação acerca da conveniência ou não para celebrar tratado, por isso o ministro é preposto do PR.\" 【9†source】"}, {"t": "O referendo parlamentar aos tratados internacionais é formalizado por meio de Decreto Legislativo antes da ratificação presidencial.", "c": "V", "e": "O Congresso expede Decreto Legislativo (art. 49, I) e encaminha ao Presidente para ratificação. Ordem: assinatura → referendo (DL) → ratificação.", "s": "Trecho do material: \"Aquiescendo, o Congresso Nacional expedirá um Decreto Legislativo (art. 49, I, CF/88) e o encaminhará ao Presidente para ratificá-lo.\" 【9†source】"}, {"t": "A ratificação é realizada perante o depositário do tratado, geralmente o Estado em que ele foi celebrado.", "c": "V", "e": "A ratificação é o ato formal perante o depositário do tratado (quem recebe/guarda os instrumentos).", "s": "Trecho do material: \"a ratificação é feita junto ao depositário do tratado... Em geral é o Estado em que foi celebrado o tratado.\" 【9†source】"}, {"t": "Adesão é a forma de um Estado se vincular a um tratado já em vigor para outros, sem necessidade de ratificação prévia por ele.", "c": "V", "e": "Adesão dispensa ratificação anterior daquele Estado (o tratado já vigora entre outros). Em OIs, pode exigir concordância de órgão competente.", "s": "Trecho do material: \"Adesão: é a vinculação do Estado sem a ratificação, uma vez que o tratado está em vigor com outros Estados.\" 【9†source】"}, {"t": "O idioma do tratado é imposto pelo Estado depositário e não pode ser objeto de consenso entre as partes.", "c": "F", "e": "A escolha do idioma é livre, cabendo aos subscritores conforme consenso. Pegadinha: confundir prática comum com imposição jurídica.", "s": "Trecho do material: \"A escolha é livre, cabendo aos subscritores a escolha, conforme consenso entre os envolvidos. Idioma do tratado.\" 【9†source】"}, {"t": "Tratados simplificados entram em vigor com a mera assinatura das partes.", "c": "V", "e": "Quanto à solenidade: tratados simplificados (executivos) entram em vigor com a assinatura; tratados solenes dependem de assinatura e ratificação.", "s": "Trecho do material: \"Tratado simplificado - Entram em vigor com a mera assinatura.\" 【9†source】"}, {"t": "Tratados solenes entram em vigor com a assinatura e a posterior ratificação.", "c": "V", "e": "A ratificação funciona como controle político-jurídico dos atos do plenipotenciário.", "s": "Trecho do material: \"Tratado solene - Dependem da assinatura e da ratificação para entrar em vigor.\" 【9†source】"}, {"t": "Tratados bilaterais entram em vigor quando ao menos uma das partes ratificar o instrumento.", "c": "F", "e": "Nos bilaterais, a vigência depende da ratificação pelos Estados pactuantes (ambos). Pegadinha: confundir regra bilateral com quóruns de multilaterais.", "s": "Trecho do material: \"Entram em vigor quando os Estados pactuantes ratificarem o mesmo.\" 【9†source】"}, {"t": "Em tratados multilaterais, a entrada em vigor pode ser quantificada (p.ex., maioria de ratificações).", "c": "V", "e": "Modelo quantificado: entra em vigor quando alcançado um número mínimo/maioria de ratificações.", "s": "Trecho do material: \"Será chamado de quantificado quando o tratado entrar em vigor a partir da ratificação da maioria dos Estados.\" 【9†source】"}, {"t": "Em tratados multilaterais, a entrada em vigor qualitativa exige a ratificação de Estados específicos previstos.", "c": "V", "e": "Modelo qualitativo: determinados Estados precisam ratificar (ex.: exemplo citado com Quioto).", "s": "Trecho do material: \"Será chamado de qualitativo... determinados Estados tenham que, obrigatoriamente, ratificar... Ex. Protocolo de Quioto...\" 【9†source】"}, {"t": "Emendas a tratados podem coexistir com o texto original, vigorando diferentes versões entre distintos grupos de partes.", "c": "V", "e": "Pelo art. 40 da CVDT/69, pode haver partes vinculadas ao texto original e outras ao texto emendado, simultaneamente.", "s": "Trecho do material: \"há a possibilidade de um tratado original estar vigendo ao mesmo tempo... e entre estas e o grupo que com elas concordou... (art. 40 da CVDT 69).\" 【9†source】"}, {"t": "A denúncia de um tratado só é possível quando houver cláusula expressa autorizando-a.", "c": "F", "e": "A ausência de cláusula não impede a denúncia; decorre da vontade estatal, observadas as condições pactuadas, sob pena de responsabilidade.", "s": "Trecho do material: \"o fato de não haver previsão no tratado acerca da denúncia não impede que a mesma seja praticada... sob pena de responsabilidade internacional do Estado.\" 【9†source】"}, {"t": "A denúncia de tratado nunca acarreta responsabilidade internacional ao Estado denunciante.", "c": "F", "e": "Se descumpridos termos/procedimentos previstos, pode haver responsabilidade internacional. Pegadinha: absolutizar regra.", "s": "Trecho do material: \"...que em regra disciplinam esta modalidade... sob pena de responsabilidade internacional do Estado.\" 【9†source】"}, {"t": "A promulgação presidencial marca o início da vigência internacional do tratado.", "c": "F", "e": "Promulgação (decreto presidencial publicado no DOU) inicia vigência interna. A vigência internacional depende dos requisitos do próprio tratado (p.ex., quórum).", "s": "Trecho do material: \"A promulgação... A partir da publicação no DOU... marca o início da vigência no território nacional... Há 2 planos de vigência...\" 【9†source】"}, {"t": "Existem dois planos de vigência: internacional e para o Estado (no plano interno).", "c": "V", "e": "O material distingue vigência internacional (requisitos do tratado) e vigência para o Estado (assunção de obrigações após ratificação).", "s": "Trecho do material: \"Há 2 planos de vigência: a) Vigência internacional... b) Vigência para o Estado...\" 【9†source】"}, {"t": "Para que haja vigência para o Estado, basta a assinatura do tratado, ainda que ele não esteja vigente internacionalmente.", "c": "F", "e": "Exige-se que o tratado esteja internacionalmente vigente e que o Estado tenha ratificado (assumindo responsabilidade internacional).", "s": "Trecho do material: \"Vigência para o Estado: ... deve estar internacionalmente vigente o tratado e deve haver a ratificação pelo Estado.\" 【9†source】"}, {"t": "Estados são os sujeitos clássicos (originários) do Direito Internacional Público.", "c": "V", "e": "Até a primeira metade do séc. XX, apenas Estados eram sujeitos do DIP; ainda hoje ocupam posição dominante.", "s": "Trecho do material: \"Estados eram os únicos sujeitos... sujeitos clássicos ou originários... posição absolutamente dominante...\" 【9†source】"}, {"t": "As organizações internacionais são sujeitos imediatos e originários do Direito Internacional.", "c": "F", "e": "OIs são sujeitos mediatos/derivados/ secundários, criados por tratados entre Estados.", "s": "Trecho do material: \"Organizações Internacionais... 'são sujeitos mediatos, derivados ou secundários'.\" 【9†source】"}, {"t": "O reconhecimento de beligerância pressupõe que a facção possua poderes de fato similares aos do Estado contra o qual se rebela.", "c": "V", "e": "Exige-se efetividade e capacidade de exercer poderes semelhantes, reconhecidos pela comunidade internacional.", "s": "Trecho do material: \"...quando as facções sublevadas se mostrem suficientemente fortes para possuir e exercer, de facto, poderes similares...\" 【9†source】"}, {"t": "Beligerantes passam a deter, entre outros, direitos relativos a bloqueio, captura e conclusão de tratados.", "c": "V", "e": "O material lista direitos típicos associados à condição beligerante.", "s": "Trecho do material: \"Dentre os direitos... encontram-se os relativos ao bloqueio, à captura, à conclusão de tratados etc.\" 【9†source】"}, {"t": "Os direitos dos beligerantes são plenos e permanentes, equivalentes aos de um Estado.", "c": "F", "e": "A situação é incipiente/interina: reconhecem-se temporariamente alguns direitos e prerrogativas.", "s": "Trecho do material: \"...caráter incipiente... reconhecem-lhes de modo apenas interino... alguns dos direitos...\" 【9†source】"}, {"t": "Insurgentes, uma vez reconhecidos, adquirem automaticamente personalidade jurídica internacional completa.", "c": "F", "e": "O reconhecimento não cria automaticamente direitos/deveres; muitos autores nem reconhecem personalidade jurídica aos insurgentes.", "s": "Trecho do material: \"...o seu reconhecimento não cria automaticamente direitos e deveres... muitos autores não reconhecem a personalidade jurídica dos insurgentes.\" 【9†source】"}, {"t": "O eventual reconhecimento de insurgentes pode afastar a qualificação de seus atos como criminosos ou de puro banditismo.", "c": "V", "e": "Conforme o material, esse é um efeito possível do reconhecimento estatal.", "s": "Trecho do material: \"eventual reconhecimento tem a consequência de fazer com que os atos dos insurgentes deixem de ser qualificados como criminosos...\" 【9†source】"}, {"t": "Movimentos de libertação nacional foram equiparados a conflitos internacionais por resoluções da Assembleia Geral da ONU (décadas de 1960–1970).", "c": "V", "e": "As guerras de libertação nacional foram equiparadas a conflitos internacionais nessas resoluções.", "s": "Trecho do material: \"...por meio de várias resoluções da Assembleia Geral da ONU, desde 1960 a 1970, em que as guerras de libertação nacional foram equiparadas aos conflitos internacionais.\" 【9†source】"}, {"t": "A OLP celebrou tratados com Líbano e Jordânia e mantém representações inclusive perante as Nações Unidas.", "c": "V", "e": "Exemplo de movimento de libertação com expressão internacional e capacidade de celebrar tratados e manter representações.", "s": "Trecho do material: \"...a Organização para a Libertação da Palestina (OLP)... celebrados com o Líbano e com a Jordânia... mantém escritórios e representações inclusive perante as Nações Unidas.\" 【9†source】"}, {"t": "A principal diferença dos movimentos de libertação nacional é que seus integrantes fazem parte do regime governamental contra o qual lutam.", "c": "F", "e": "É justamente o oposto: não fazem parte do regime governamental contra o qual lutam.", "s": "Trecho do material: \"A diferença... reside no fato de que aqueles que o integram não fazem parte do regime governamental contra o qual estão lutando.\" 【9†source】"}, {"t": "Conflito internacional é toda oposição de interesses ou teses jurídicas entre Estados/OIs, não necessariamente desaguando em guerra.", "c": "V", "e": "Abrange desde divergência sobre cláusula de tratado até desacordos de fato ou de direito.", "s": "Trecho do material: \"São desacordos... entre dois Estados ou Organizações Internacionais. Não, necessariamente, desaguam em guerra...\" 【9†source】"}, {"t": "Entre as finalidades dos instrumentos de solução de controvérsias estão prevenir o recurso ao uso privado da força e solucionar controvérsias.", "c": "V", "e": "O material diferencia uma finalidade impeditiva (evitar uso da força) e outra preventiva (solucionar controvérsias).", "s": "Trecho do material: \"Prevenir o recurso ao uso privado da força... Solucionar as controvérsias...\" 【9†source】"}, {"t": "Meios pacíficos de solução incluem meio diplomático, político, semijudicial, judicial e sanções/meios coercitivos.", "c": "V", "e": "O material agrupa os meios pacíficos nessas categorias, antes da hipótese de guerra.", "s": "Trecho do material: \"MEIOS PACÍFICOS... 1. MEIO DIPLOMÁTICO; 2. MEIO POLÍTICO; 3. MEIO SEMIJUDICIAL; 4. MEIO JUDICIAL; 5. SANÇÕES OU MEIOS COERCITIVOS.\" 【9†source】"}, {"t": "Negociação direta é conduzida por um terceiro neutro, aproximando as partes sem propor solução.", "c": "F", "e": "Negociação direta é entre as partes. A descrição dada corresponde a bons ofícios.", "s": "Trecho do material: \"Negociação direta - Entre as partes envolvidas.\" / \"Bons ofícios - ... um terceiro... auxilia na chegada de uma solução amistosa.\" 【9†source】"}, {"t": "Bons ofícios consistem na ajuda de um terceiro para aproximar as partes, sem propor a solução ao litígio.", "c": "V", "e": "Difere da mediação, na qual o terceiro conhece o problema e propõe solução.", "s": "Trecho do material: \"Bons ofícios - ... um terceiro... para, sem o papel de solucionar o problema, auxilia na chegada de uma solução amistosa.\" 【9†source】"}, {"t": "O sistema de consultas funciona como etapa preparatória para futura negociação, afinando os pontos controvertidos.", "c": "V", "e": "As partes consultam-se para delimitar controvérsias e preparar terreno para negociar.", "s": "Trecho do material: \"Sistema de Consultas - ... consultam-se mutuamente... preparando terreno para uma futura negociação...\" 【9†source】"}, {"t": "A mediação é menos solene e menos interventiva do que os bons ofícios.", "c": "F", "e": "Mediação é mais solene e com ingerência mais acentuada: o terceiro toma conhecimento do problema e propõe solução.", "s": "Trecho do material: \"Diz-se que a mediação é mais solene e constitui ingerência mais acentuada (quando comparada ao Bons Ofícios).\" 【9†source】"}, {"t": "Conciliação normalmente envolve uma comissão com representantes e pessoas neutras, não apenas um único conciliador.", "c": "V", "e": "É traço distintivo em relação à mediação.", "s": "Trecho do material: \"Conciliação - ... uma comissão de conciliadores, composta por representantes... e também de pessoas neutras...\" 【9†source】"}, {"t": "O inquérito internacional busca apurar fatos por comissão, impondo aos Estados dever de colaboração e acesso.", "c": "V", "e": "Muito comum em OIs; Estados devem permitir presença e fornecer dados necessários.", "s": "Trecho do material: \"Inquérito - ... comissão... apurar os fatos... implicando o dever dos Estados em suportar a presença... bem como o dever de fornecer-lhes os dados necessários...\" 【9†source】"}, {"t": "As sanções do art. 41 da Carta da ONU envolvem o emprego de forças armadas para tornar efetivas as decisões do Conselho de Segurança.", "c": "F", "e": "Art. 41 trata de medidas sem envolver uso de forças armadas (p.ex., interrupção de relações econômicas e diplomáticas). Pegadinha: confundir arts. 41 e 42.", "s": "Trecho do material: \"ARTIGO 41 - ... medidas que, sem envolver o emprego de forças armadas... interrupção... e o rompimento das relações diplomáticas.\" 【9†source】"}, {"t": "O fenômeno bélico é atualmente inadmitido no Direito Internacional, devendo ser analisado à luz de princípios e normas que relativizam a soberania.", "c": "V", "e": "O material destaca inadmissibilidade e análise restrita pela moldura jurídica internacional contemporânea.", "s": "Trecho do material: \"A guerra é um ato de violência atualmente inadmitido no Direito Internacional... levando em conta... relativização da soberania estatal.\" 【9†source】"}, {"t": "No Brasil, a declaração de guerra envolve competência da União, autorização do Congresso Nacional, atuação do Presidente e do Conselho de Defesa Nacional.", "c": "V", "e": "O esquema constitucional citado: União (art. 21, II), CN (art. 49, II), Presidente (art. 84, XIX; 137), CDN (art. 91, §1º, I).", "s": "Trecho do material: \"Competência da União (21, II CF) / Autorização do CN (49, II CF) / Presidente (84, XIX, 137 CF) / CDN (91, § 1º, I CF).\" 【9†source】"}, {"t": "A declaração de guerra não afeta relações diplomáticas entre os Estados beligerantes.", "c": "F", "e": "O material menciona o rompimento imediato das relações diplomáticas e consulares.", "s": "Trecho do material: \"Rompimento imediato das relações diplomáticas e consulares.\" 【9†source】"}, {"t": "A deflagração de guerra pode prejudicar tratados anteriormente celebrados entre as partes.", "c": "V", "e": "Efeito típico listado no material.", "s": "Trecho do material: \"Prejuízo os tratados anteriormente celebrados entre as partes.\" 【9†source】"}, {"t": "As hostilidades têm início quando, mesmo sem autorização, forças atacam de fato o território de outro Estado.", "c": "F", "e": "O texto vincula o início à autorização da luta armada quando o governo de um Estado ataca de fato o território de outro. Pegadinha: ausência de autorização.", "s": "Trecho do material: \"As hostilidades têm início com a autorização da luta armada, quando o governo de um Estado ataca de fato o território de outro.\" 【9†source】"}, {"t": "Armistício é o fim da guerra, equivalendo ao tratado de paz.", "c": "F", "e": "Armistício é suspensão provisória do conflito/hostilidades, visando à paralisação definitiva, mas não é o término jurídico da guerra.", "s": "Trecho do material: \"Armistício - Não é propriamente o final da guerra, mas a suspensão provisória do conflito...\" 【9†source】"}, {"t": "A guerra pode terminar por vitória de uma parte ou por tratado de paz.", "c": "V", "e": "São formas de término elencadas no material.", "s": "Trecho do material: \"Término - Vitória de uma parte sobre a outra. Tratado de paz.\" 【9†source】"}, {"t": "Crimes contra a paz incluem planejar, preparar, incitar ou contribuir para a guerra, ou participar de conspiração para a guerra.", "c": "V", "e": "Categoria indicada no material sob competência do TPI (no material: TPIB).", "s": "Trecho do material: \"a) crimes contra a paz - planejar, preparar, incitar ou contribuir para a guerra...\" 【9†source】"}, {"t": "Crimes de guerra abrangem, entre outros, assassinato cruel de prisioneiros de guerra, saques e destruição injustificada.", "c": "V", "e": "O material lista exemplos típicos de violações ao direito costumeiro de guerra.", "s": "Trecho do material: \"b) crimes de guerra - violação ao direito costumeiro de guerra, tais como... assassinato cruel de prisioneiro de guerra... saques... destruição...\" 【9†source】"}, {"t": "Crimes contra a humanidade exigem que os atos sejam cometidos exclusivamente durante um conflito armado internacional.", "c": "F", "e": "O material diz: antes ou durante a guerra; não exige que seja conflito internacional. Pegadinha: restringir temporal/espacialmente.", "s": "Trecho do material: \"c) crimes contra a humanidade - ... contra a população civil antes ou durante a guerra...\" 【9†source】"}, {"t": "Bons ofícios e mediação são idênticos, pois em ambos o terceiro não propõe solução.", "c": "F", "e": "Na mediação o terceiro propõe solução; nos bons ofícios, apenas aproxima as partes.", "s": "Trecho do material: \"...na mediação... propõe uma solução pacífica a ambas.\" / \"Bons ofícios... sem o papel de solucionar o problema...\" 【9†source】"}, {"t": "Conciliação difere do inquérito porque, na conciliação, a comissão também propõe uma solução, não apenas apura fatos.", "c": "V", "e": "Inquérito apura fatos; conciliação envolve comissão que trabalha em proposta amigável.", "s": "Trecho do material: \"Conciliação... comissão de conciliadores\" / \"Inquérito... apurar os fatos...\" 【9†source】"}, {"t": "O art. 3º comum das Convenções de Genebra de 1949 e o Protocolo II/1977 são citados como marcos normativos aplicáveis a conflitos não internacionais.", "c": "V", "e": "O material referencia o art. 3º comum e o Protocolo II ao tratar de beligerantes e conflitos bélicos.", "s": "Trecho do material: \"(art. 3º comum das quatro Convenções de Genebra de 1949... Protocolo II adicional... 1977...)\" 【9†source】"}, {"t": "A escolha do idioma do tratado é matéria de direito interno de cada Estado, não cabendo consenso entre partes.", "c": "F", "e": "O material afirma expressamente que a escolha é livre conforme consenso entre os envolvidos.", "s": "Trecho do material: \"A escolha é livre... conforme consenso entre os envolvidos. Idioma do tratado.\" 【9†source】"}, {"t": "O registro do tratado na ONU é condição indispensável para que o tratado produza efeitos entre as partes contratantes.", "c": "F", "e": "Não é condição de validade/eficácia entre as partes; relaciona-se à solução de controvérsias no âmbito da ONU.", "s": "Trecho do material: \"Os Tratados... não necessitam estar registrados na ONU... registro... para que a ONU dirima conflitos...\" 【9†source】"}, {"t": "A promulgação por Decreto Presidencial no Brasil ocorre como decorrência da ratificação ou adesão e é publicada no DOU.", "c": "V", "e": "Esse decreto marca o início de vigência interna do tratado.", "s": "Trecho do material: \"A promulgação no Brasil dá-se por meio do decreto presidencial... A partir da publicação no DOU...\" 【9†source】"}, {"t": "Tratados multilaterais nunca admitem a técnica de entrada em vigor qualitativa.", "c": "F", "e": "Admite-se sim a entrada em vigor qualitativa, exigindo-se a ratificação de Estados-chave (ex.: exemplo do material).", "s": "Trecho do material: \"Será chamado de qualitativo... determinados Estados tenham que, obrigatoriamente, ratificar...\" 【9†source】"}, {"t": "O reconhecimento de beligerância confere status de igualdade jurídica com a ordem estatal, mas de modo apenas interino.", "c": "V", "e": "O reconhecimento é temporário/incipiente, não pleno como o de um Estado.", "s": "Trecho do material: \"...status de igualdade jurídica... caráter incipiente... de modo apenas interino...\" 【9†source】"}, {"t": "As sanções do art. 41 podem incluir a interrupção completa ou parcial das comunicações e o rompimento de relações diplomáticas.", "c": "V", "e": "São exemplos listados no texto do art. 41 reproduzido no material.", "s": "Trecho do material: \"Estas poderão incluir a interrupção... dos meios de comunicação... e o rompimento das relações diplomáticas.\" 【9†source】"}, {"t": "Armistício é etapa necessária e suficiente para o término formal da guerra.", "c": "F", "e": "Não é o término formal; é suspensão provisória das hostilidades.", "s": "Trecho do material: \"Armistício - Não é propriamente o final da guerra...\" 【9†source】"}, {"t": "Crimes de guerra incluem deportação de populações civis para trabalho escravo ou outros propósitos.", "c": "V", "e": "Está mencionado no rol exemplificativo do material.", "s": "Trecho do material: \"b) crimes de guerra... deportação de populações civis... para trabalho escravo ou para qualquer outro propósito...\" 【9†source】"}, {"t": "Crimes contra a humanidade dependem de violação ao direito doméstico do país onde perpetrados para se configurarem.", "c": "F", "e": "Independentemente de violação ou não do direito doméstico, podem configurar crimes contra a humanidade.", "s": "Trecho do material: \"...independentemente se, em violação ou não do direito doméstico do país em que foi perpetrado.\" 【9†source】"}];
+
+  const quiz = document.getElementById('quiz');
+
+  data.forEach((q, i) => {
+    const card = document.createElement('div');
+    card.className = 'question';
+    const stem = document.createElement('div');
+    stem.className = 'qtitle';
+    stem.innerHTML = '<span class="badge">'+(i+1)+'</span><div class="stem">'+q.t+'</div>';
+    card.appendChild(stem);
+
+    const opts = document.createElement('div');
+    opts.className = 'options';
+
+    const btnV = document.createElement('button');
+    btnV.className = 'option';
+    btnV.textContent = 'Verdadeiro';
+    btnV.addEventListener('click', () => check(btnV, 'V', q.c, i));
+
+    const btnF = document.createElement('button');
+    btnF.className = 'option';
+    btnF.textContent = 'Falso';
+    btnF.addEventListener('click', () => check(btnF, 'F', q.c, i));
+
+    opts.appendChild(btnV); opts.appendChild(btnF);
+    card.appendChild(opts);
+
+    const fb = document.createElement('div');
+    fb.id = 'fb-'+i;
+    fb.className = 'feedback';
+    card.appendChild(fb);
+
+    const expl = document.createElement('div');
+    expl.id = 'ex-'+i;
+    expl.className = 'explanation';
+    expl.innerHTML = '<strong>Explicação:</strong> '+q.e+'<div class="src"><em>'+q.s+'</em></div>';
+    card.appendChild(expl);
+
+    quiz.appendChild(card);
+  });
+
+  function check(button, chosen, correct, idx){
+    const options = button.parentElement.querySelectorAll('.option');
+    options.forEach(b => b.disabled = true);
+    if (chosen === correct){
+      button.classList.add('correct');
+      setfb(idx, true);
+    } else {
+      button.classList.add('incorrect');
+      setfb(idx, false);
+      // Indicar a correta
+      options.forEach(b => {
+        if ((b.textContent.startsWith('V') && correct === 'V') ||
+            (b.textContent.startsWith('F') && correct === 'F')) {
+          b.classList.add('correct');
+        }
+      });
+    }
+    // Mostrar explicação
+    const ex = document.getElementById('ex-'+idx);
+    ex.style.display = 'block';
+  }
+
+  function setfb(idx, ok){
+    const fb = document.getElementById('fb-'+idx);
+    if (ok){ fb.textContent = '✅ Correto'; fb.classList.add('ok'); }
+    else { fb.textContent = '❌ Incorreto'; fb.classList.add('err'); }
+  }
+})();
+</script>
+</body>
+</html>
